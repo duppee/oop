@@ -1,0 +1,11 @@
+move_up w
+move_down s
+move_left a
+move_right d
+end_turn e
+main_menu q
+use_ability f
+change_view m
+inventory i
+save_game k
+load_game l
